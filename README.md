@@ -1,6 +1,6 @@
 # IBNR Loss Reserving: Chain-Ladder vs Bornhuetter-Ferguson vs Bayesian
 
-This project implements and compares three actuarial methods for estimating IBNR (Incurred But Not Reported) loss reserves using the well-known RAA triangle from Mack (1993). All methods are implemented from scratch in base R — no actuarial packages — to demonstrate a clear understanding of the underlying mathematics.
+This project implements and compares three actuarial methods for estimating IBNR (Incurred But Not Reported) loss reserves using the well-known RAA triangle from Mack (1993). All methods are implemented from scratch in base R; no actuarial packages; to demonstrate a clear understanding of the underlying mathematics.
 
 ---
 

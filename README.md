@@ -8,9 +8,9 @@ This project implements and compares three actuarial methods for estimating IBNR
 
 | Method | Description |
 |--------|-------------|
-| **Chain-Ladder (CL)** | Extrapolates historical loss development patterns (age-to-age factors) forward to project each accident year to its ultimate loss. Pure data-driven — no prior assumptions. |
+| **Chain-Ladder (CL)** | Extrapolates historical loss development patterns (age-to-age factors) forward to project each accident year to its ultimate loss. Pure data-driven and no prior assumptions. |
 | **Bornhuetter-Ferguson (BF)** | A credibility blend: uses the Chain-Ladder development pattern to determine what fraction of losses has emerged, then applies a prior expected ultimate to estimate the unreported portion. Less sensitive to volatile early emergence than CL. |
-| **Bayesian (Normal-Normal conjugate)** | Treats each accident year's ultimate as an unknown with a Normal prior (calibrated from fully-developed years) and updates it using a Normal likelihood. Produces a full posterior distribution, enabling explicit uncertainty quantification via credible intervals. No sampling required — closed-form algebra. |
+| **Bayesian (Normal-Normal conjugate)** | Treats each accident year's ultimate as an unknown with a Normal prior (calibrated from fully-developed years) and updates it using a Normal likelihood. Produces a full posterior distribution, enabling explicit uncertainty quantification via credible intervals. No sampling required, only used closed-form algebra. |
 
 ---
 

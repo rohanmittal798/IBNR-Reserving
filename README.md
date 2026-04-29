@@ -82,7 +82,7 @@ TOTAL            160,987      213,121   52,135      211,572   50,585         206
 
 - **BF produces lower reserves than CL for young, volatile accident years.** For accident years AY1989–AY1991 (3 or fewer development periods of data), BF reserves are meaningfully lower than CL reserves (e.g., AY1989: BF $8,553k vs CL $10,907k). This is because BF anchors to the prior expected ultimate rather than amplifying noisy early emergence through a large CDF.
 
-- **The Bayesian model shrinks estimates toward the prior for mature years.** For accident years that are already well-developed (AY1982–AY1986), the Bayesian posterior is pulled toward the prior mean ($18,834k), producing lower reserves — or even slightly negative point estimates — compared to CL and BF. This reflects the influence of the weakly informative prior in the context of limited fully-developed training data.
+- **The Bayesian model shrinks estimates toward the prior for mature years.** For accident years that are already well-developed (AY1982–AY1986), the Bayesian posterior is pulled toward the prior mean ($18,834k), producing lower reserves; or even slightly negative point estimates; compared to CL and BF. This reflects the influence of the weakly informative prior in the context of limited fully-developed training data.
 
 - **The Bayesian model's main advantage is uncertainty quantification.** Unlike CL and BF, which give only point estimates, the Bayesian model produces 90% credible intervals for each reserve. The total reserve credible interval ($13,513k–$76,779k) illustrates the substantial uncertainty inherent in early-period projections.
 
